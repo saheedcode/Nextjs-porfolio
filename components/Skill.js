@@ -20,6 +20,8 @@ const skillGroups = [
     title: 'Backend & APIs',
     description: 'Server-side application logic, secure authentication, and reliable API integrations.',
     skills: [
+      { name: 'Python', src: 'https://cdn.simpleicons.org/python/3776AB' },
+      { name: 'Django', src: 'https://cdn.simpleicons.org/django/092E20' },
       { name: 'Node.js', src: 'https://cdn.simpleicons.org/nodedotjs/339933' },
       { name: 'Express.js', src: 'https://cdn.simpleicons.org/express/000000' },
       { name: 'REST API', icon: Network },

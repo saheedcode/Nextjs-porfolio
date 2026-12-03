@@ -5,7 +5,7 @@ import Image from 'next/image';
 const strengths = ['React & Next.js', 'Responsive Interfaces', 'Full-Stack Features'];
 
 const quickStats = [
-  { value: '3+', label: 'Years Experience' },
+  { value: '4+', label: 'Years Experience' },
   { value: '20+', label: 'Projects Built' },
   { value: 'React + Next.js', label: 'Core Stack' },
 ];
@@ -32,7 +32,7 @@ export default function Hero() {
               <span className="block text-blue-700">that make work simpler.</span>
             </h1>
             <h2 className="text-xl font-semibold text-slate-700 md:text-2xl">
-              I&apos;m Saheed Samotu, a frontend developer focused on React, Next.js, and thoughtful product experiences.
+              I&apos;m Saheed Samotu, a developer with four years of experience building React, Next.js, Python, and Django products.
             </h2>
           </div>
 

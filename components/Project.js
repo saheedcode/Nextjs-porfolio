@@ -16,6 +16,15 @@ const projects = [
     repo: '#',
   },
   {
+    title: 'NairaFlow',
+    category: 'Fintech Platform',
+    desc: 'NairaFlow is a secure digital banking platform for transfers, bill payments, savings, merchant services, and real-time financial activities. I built the full-stack experience with Python and Django, combining dependable backend workflows with a polished, responsive interface.',
+    tags: ['Python', 'Django', 'Fintech'],
+    image: '/images/nairaflow.png',
+    live: 'https://naira-flow-frontend-m5yt.vercel.app',
+    repo: '#',
+  },
+  {
     title: 'Exclusive Online Store',
     category: 'E-commerce Platform',
     desc: 'An online storefront for discovering products across electronics, fashion, gaming, and home categories, with promotional offers, product ratings, wishlists, and a shopping cart.',
