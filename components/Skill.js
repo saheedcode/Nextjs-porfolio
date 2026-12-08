@@ -16,7 +16,7 @@ const skillGroups = [
       { name: 'Tailwind', src: 'https://cdn.simpleicons.org/tailwindcss/06B6D4' },
     ],
   },
-  {
+  {     
     title: 'Backend & APIs',
     description: 'Server-side application logic, secure authentication, and reliable API integrations.',
     skills: [

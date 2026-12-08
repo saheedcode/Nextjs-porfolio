@@ -2,7 +2,7 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { FiExternalLink, FiGithub } from 'react-icons/fi';
-import { ArrowRight } from 'lucide-react';
+import { ArrowDown, ArrowUp } from 'lucide-react';
 import Image from 'next/image';
 
 const projects = [
@@ -22,6 +22,15 @@ const projects = [
     tags: ['Python', 'Django', 'Fintech'],
     image: '/images/nairaflow.png',
     live: 'https://naira-flow-frontend-m5yt.vercel.app',
+    repo: '#',
+  },
+  {
+    title: 'Payyng',
+    category: 'Cross-border Fintech Platform',
+    desc: 'A cross-border financial platform for receiving USD, GBP, and EUR, converting funds to naira, paying bills, and spending with virtual cards. Built with Next.js and a Node.js/Express backend.',
+    tags: ['Next.js', 'Node.js', 'Express'],
+    image: '/images/payyng.png',
+    live: 'https://payyng.com/',
     repo: '#',
   },
   {
@@ -105,18 +114,9 @@ export default function RecentProjects() {
             <p className="mb-2 text-sm font-semibold uppercase tracking-[0.22em] text-blue-600">My Projects</p>
             <h2 className="text-3xl font-black tracking-tight text-slate-900 md:text-4xl">Selected work, from polished interfaces to full-stack product experiences</h2>
           </div>
-
-          <button
-            type="button"
-            onClick={() => setShowAll(!showAll)}
-            className="inline-flex items-center gap-2 self-start text-sm font-semibold text-blue-600 md:self-auto"
-            aria-label={showAll ? 'Show less projects' : 'View all projects'}
-          >
-            {showAll ? 'Show Less' : 'View All Projects'} <ArrowRight size={18} />
-          </button>
         </div>
 
-        <motion.div layout className="grid gap-8 md:grid-cols-2 xl:grid-cols-3">
+        <motion.div id="projects-grid" layout className="grid gap-8 md:grid-cols-2 xl:grid-cols-3">
           <AnimatePresence>
             {displayedProjects.map((project) => (
               <motion.div
@@ -172,6 +172,21 @@ export default function RecentProjects() {
             ))}
           </AnimatePresence>
         </motion.div>
+
+        <div className="mt-12 flex justify-center">
+          <button
+            type="button"
+            onClick={() => setShowAll(!showAll)}
+            aria-expanded={showAll}
+            aria-controls="projects-grid"
+            className="group inline-flex min-h-14 items-center gap-3 rounded-full bg-slate-900 py-2 pl-6 pr-2 text-sm font-semibold text-white shadow-lg shadow-slate-900/10 transition duration-200 hover:-translate-y-0.5 hover:bg-blue-700 hover:shadow-xl hover:shadow-blue-900/15 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-200"
+          >
+            {showAll ? 'Show fewer projects' : 'View all projects'}
+            <span className="flex h-10 w-10 items-center justify-center rounded-full bg-white/15 transition-colors group-hover:bg-white/20">
+              {showAll ? <ArrowUp size={18} /> : <ArrowDown size={18} />}
+            </span>
+          </button>
+        </div>
       </div>
     </section>
   );
